@@ -47,7 +47,7 @@ through the Python services down to the Terraform that provisions all of it.
 |         [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | 11 |   [7](https://github.com/sqlfluff/sqlfluff/pulls?q=is%3Apr+is%3Amerged+author%3A555aaditya)   |  ${\color{green}\textsf{+1,625}}$ ${\color{red}\textsf{-64}}$ |  ⭐ 10,062 |
 |         [openclaw/openclaw](https://github.com/openclaw/openclaw) | 21 |   [6](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged+author%3A555aaditya)   |   ${\color{green}\textsf{+541}}$ ${\color{red}\textsf{-85}}$  | ⭐ 396,384 |
 |   [useopendesk/opendesk](https://github.com/useopendesk/opendesk) | 4  |  [4](https://github.com/useopendesk/opendesk/pulls?q=is%3Apr+is%3Amerged+author%3A555aaditya) |   ${\color{green}\textsf{+934}}$ ${\color{red}\textsf{-11}}$  |   ⭐ 539   |
-| [narwhals-dev/narwhals](https://github.com/narwhals-dev/narwhals) | 7  | [3](https://github.com/narwhals-dev/narwhals/pulls?q=is%3Apr+is%3Amerged+author%3A555aaditya) |   ${\color{green}\textsf{+82}}$ ${\color{red}\textsf{-48}}$   |  ⭐ 1,761  |
+| [narwhals-dev/narwhals](https://github.com/narwhals-dev/narwhals) | 7  | [3](https://github.com/narwhals-dev/narwhals/pulls?q=is%3Apr+is%3Amerged+author%3A555aaditya) |   ${\color{green}\textsf{+82}}$ ${\color{red}\textsf{-48}}$   |  ⭐ 1,784  |
 
 </div>
 
