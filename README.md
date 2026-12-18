@@ -60,6 +60,7 @@ through the Python services down to the Terraform that provisions all of it.
 |          **Svetra Lab**        |                                                                                                  |
 |                       [Svetra] | Compiles a small `svetra.yaml` into locked down Postgres, row level security and Zod types for Supabase. [Website](https://svetra-lab.github.io/Svetra/). |
 |                 [svetrix-core] | Quant research runtime: market data, simulation, backtesting and paper trading (paper only). |
+|       [svetrix-options-engine] | Options maths with no I/O: pricing, Greeks, implied volatility and surfaces. |
 |          **Quant & Trading**   |                                                                                                  |
 |  [Stock-Backtesting-Pipeline]  | Algorithmic backtesting engine built from mathematical first principles with no pandas or numpy. |
 |          [StockMarketAnalysis] | Dockerised Kafka producer streaming live market data.                                            |
@@ -94,6 +95,7 @@ through the Python services down to the Terraform that provisions all of it.
 [Stock-Backtesting-Pipeline]: https://github.com/555aaditya/Stock-Backtesting-Pipeline
 [StockMarketAnalysis]: https://github.com/555aaditya/StockMarketAnalysis
 [URL-Shortener]: https://github.com/555aaditya/URL-Shortener
+[svetrix-options-engine]: https://github.com/svetra-lab/svetrix-options-engine
 [svetrix-core]: https://github.com/svetra-lab/svetrix-core
 [Svetra]: https://github.com/svetra-lab/Svetra
 
