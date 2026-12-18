@@ -7,6 +7,7 @@ build organisation wide internal tools, agentic AI workflows and the cloud infra
 them. Outside work I build quantitative trading tooling from first principles and play a reasonable game of chess.
 
 <p align="center">
+  <a href="https://555aaditya.github.io"><strong>&#8598; portfolio</strong></a> &nbsp;
   <a href="https://www.linkedin.com/in/555aaditya/"><strong>&#8598; linkedin</strong></a> &nbsp;
   <a href="https://github.com/aaditya-sinha-oaknorth"><strong>&#8598; oaknorth</strong></a> &nbsp;
   <a href="#projects" title="projects listed below"><strong>&#8601; projects</strong></a> &nbsp;
